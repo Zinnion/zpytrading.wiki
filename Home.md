@@ -2,7 +2,7 @@ Welcome to the zpytrading wiki!
 
 ### ZTRADING_LIB
 
-`zpytrading` leverages Zinnion C / C++ library called `libztrading.so` you need to download it and export the environment variable with its location.
+`zpytrading` leverages Zinnion C / C++ library called `libztrading.so` you need to download it and export the environment variable indicating its location
 
 ## Download
  - Linux 
