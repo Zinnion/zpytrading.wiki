@@ -20,11 +20,11 @@ Welcome to the zpytrading wiki!
 ## Set environment 
  - Linux 
 
-   `export ZTRADING_LIB=/urs/local/lib/libztrading.so`
+   `export ZTRADING_LIB=/usr/local/lib/libztrading.so`
 
  - macOS 
 
-   `export ZTRADING_LIB=/urs/local/lib/libztrading.so`
+   `export ZTRADING_LIB=/usr/local/lib/libztrading.so`
 
  - Windows 
 
