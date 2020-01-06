@@ -7,11 +7,11 @@ Welcome to the zpytrading wiki!
 ## Download
  - Linux 
 
-   `wget https://storage.zinnion.com/ztrading/libztrading.tar.gz --no-check-certificate && tar -zxvf libztrading.tar.gz && sudo mv libztrading.so /urs/local/lib/`
+   `wget https://storage.zinnion.com/ztrading/libztrading.tar.gz --no-check-certificate && tar -zxvf libztrading.tar.gz && sudo mv lib/libztrading.so /urs/local/lib/`
 
  - macOS 
 
-   `wget https://storage.zinnion.com/ztrading/libztrading.tar.gz --no-check-certificate && tar -zxvf libztrading.tar.gz && sudo mv libztrading.so /urs/local/lib/`
+   `wget https://storage.zinnion.com/ztrading/libztrading.tar.gz --no-check-certificate && tar -zxvf libztrading.tar.gz && sudo mv lib/libztrading.so /urs/local/lib/`
 
  - Windows 
 
