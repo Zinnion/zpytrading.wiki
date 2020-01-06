@@ -1,0 +1,31 @@
+Welcome to the zpytrading wiki!
+
+### ZTRADING_LIB
+
+`zpytrading` leverages Zinnion C / C++ library called `libztrading.so` you need to download it and export the environment variable with its location.
+
+## Download
+ - Linux 
+
+   `wget https://storage.zinnion.com/ztrading/libztrading.tar.gz && tar -zxvf libztrading.tar.gz && sudo mv libztrading.so /urs/local/lib/`
+
+ - macOS 
+
+   `wget https://storage.zinnion.com/ztrading/libztrading.tar.gz && tar -zxvf libztrading.tar.gz && sudo mv libztrading.so /urs/local/lib/`
+
+ - Windows 
+
+   Not supported
+
+## Set environment 
+ - Linux 
+
+   `export ZTRADING_LIB=/urs/local/lib/libztrading.so`
+
+ - macOS 
+
+   `export ZTRADING_LIB=/urs/local/lib/libztrading.so`
+
+ - Windows 
+
+   Not supported
